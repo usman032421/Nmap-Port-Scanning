@@ -1,82 +1,92 @@
 # Nmap Port Scanning
 
-A practical cybersecurity lab using **Nmap (Network Mapper)** on Microsoft Windows. This assignment covers installation verification, local subnet host discovery, and TCP port/service scanning on localhost.
+A practical cybersecurity lab using **Nmap (Network Mapper)** on Microsoft Windows. This assignment demonstrates installation verification, local network host discovery, and TCP port/service scanning on localhost.
 
 ## Lab Environment
 
-- **Operating system:** Microsoft Windows 10 (Build 10.0.19045.6466)
-- **Nmap version:** 7.993
-- **Subnet:** 192.168.1.0/24
-- **Local target:** 127.0.0.1
-- **Assignment date:** December 11, 2026
+| Item | Details |
+|---|---|
+| Operating System | Microsoft Windows 10 (Build 10.0.19045.6466) |
+| Nmap Version | 7.993 |
+| Local Subnet | `192.168.1.0/24` |
+| Localhost Target | `127.0.0.1` |
+| Assignment Date | December 11, 2026 |
 
 ## Objectives
 
-- Verify Nmap installation and compiled libraries.
+- Verify the Nmap installation and version.
 - Discover active hosts on the authorized local subnet.
 - Perform a TCP SYN scan and service/version detection on localhost.
-- Interpret open and closed port states and detected services.
+- Understand open and closed port states and detected services.
 
-## Practical Tasks
+## Practical Tasks and Commands
 
-### 1. Verify Nmap installation
+### 1. Verify Nmap Installation
 
 ```bash
 nmap --version
 ```
 
-The recorded environment reports Nmap 7.993 on Windows.
+The recorded environment reports Nmap version 7.993 on Windows.
 
-### 2. Discover active hosts on the local subnet
+### 2. Discover Active Hosts on the Local Subnet
 
 ```bash
 nmap -sn 192.168.1.0/24
 ```
 
-The scan checked 256 addresses in the /24 subnet and identified 8 active hosts in 14.80 seconds.
+The scan checked 256 addresses in the /24 subnet and identified **8 active hosts** in 14.80 seconds.
 
-### 3. Scan localhost ports and identify services
+### 3. Scan Localhost Ports and Detect Services
 
 ```bash
 nmap -sS -sV -T4 127.0.0.1
 ```
 
-The recorded scan found 4 open TCP ports and 996 closed TCP ports:
+The recorded scan found **4 open TCP ports** and **996 closed TCP ports**.
 
-| Port | Detected service |
+| Port | Detected Service |
 |---|---|
 | 135/tcp | msrpc |
 | 445/tcp | microsoft-ds? |
 | 1001/tcp | webpush? |
 | 5357/tcp | wsdapi? |
 
-A question mark indicates that Nmap did not fully identify the service/version.
+A question mark indicates that Nmap's service identification was uncertain.
 
 ## Screenshots
 
-### Nmap version and environment verification
+The screenshots below document the commands and results from the practical lab.
 
-![Nmap version verification](Screenshots/01-nmap-screenshot.png)
+### 1. Nmap Version and Environment Verification
 
-### Local subnet host discovery
+![Nmap version verification](Screenshots/01-nmap-screenshot.jpeg)
+
+### 2. Local Subnet Host Discovery
 
 ![Subnet host discovery](Screenshots/02-nmap-screenshot.jpeg)
 
-### Localhost TCP SYN and service scan
+### 3. Localhost TCP SYN and Service Scan
 
 ![Localhost port scan](Screenshots/03-nmap-screenshot.jpeg)
 
 ## Assignment Report
 
-The detailed practical report is included as **Assignment 3 Nmap.docx**.
+The detailed practical report is intended to be available in this repository as **Assignment 3 Nmap.docx**.
 
 ## Learning Outcomes
 
-This exercise provides hands-on practice with Nmap installation verification, host discovery, TCP SYN scanning, service/version detection, and interpretation of network exposure on Windows.
+Through this practical, the student gained hands-on experience with:
+
+- Nmap installation and version verification.
+- Host discovery on a local subnet.
+- TCP SYN port scanning.
+- Service and version detection.
+- Interpreting open and closed network ports.
 
 ## Safety and Authorization
 
-All scans documented in this repository were performed on the student's own Windows machine and local lab network. Scan only systems and networks that you own or have explicit permission to test.
+All scans documented in this repository were performed on the student's own Windows machine and local lab network. Only scan systems and networks that you own or have explicit permission to test.
 
 ## References
 
