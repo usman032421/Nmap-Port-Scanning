@@ -65,8 +65,7 @@ Screenshots/01-nmap-version.jpeg
 Screenshots/Host Discovery.jpeg
 
 ### 3. Localhost TCP SYN and Service Scan
-
-![Localhost port scan](Screenshots/03-nmap-screenshot.jpeg)
+Screenshots/Localhost Port Scanning.jpeg
 
 ## Assignment Report
 
