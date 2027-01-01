@@ -59,12 +59,10 @@ A question mark indicates that Nmap's service identification was uncertain.
 The screenshots below document the commands and results from the practical lab.
 
 ### 1. Nmap Version and Environment Verification
-
-![Nmap version verification](Screenshots/01-nmap-screenshot.jpeg)
+Screenshots/01-nmap-version.jpeg
 
 ### 2. Local Subnet Host Discovery
-
-![Subnet host discovery](Screenshots/02-nmap-screenshot.jpeg)
+Screenshots/Host Discovery.jpeg
 
 ### 3. Localhost TCP SYN and Service Scan
 
